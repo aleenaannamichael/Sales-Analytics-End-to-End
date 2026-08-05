@@ -53,5 +53,7 @@ The workbook contains the following worksheets:
 - Evaluated overall business performance.
 
 
-📁 File:
+📁 Files:
+
+- SalesDashboard.xlsx
 - SalesDashboard_Screenshot.png
