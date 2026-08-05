@@ -25,4 +25,4 @@ The dataset includes:
 - Sales
 
 File:
-- Dataset.xlsx
+- sales_data.xlsx
