@@ -56,4 +56,4 @@ The workbook contains the following worksheets:
 📁 Files:
 
 - SalesDashboard.xlsx
-- SalesDashboard_Screenshot.png
+- Excel_Dashboard.png
