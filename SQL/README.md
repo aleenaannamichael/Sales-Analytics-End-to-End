@@ -33,6 +33,7 @@ This project analyzes sales data using MySQL. SQL queries are used to retrieve b
 - Monthly sales analysis
 
 
-📁 File
+📁 Files
 
+- cleaned_sales_data.csv
 - salesdashboard.sql
