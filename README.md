@@ -23,7 +23,7 @@ This project demonstrates an end-to-end Sales Analytics workflow using multiple 
 
 
 📂 Repository Structure
-
+```text
 Sales-Analytics-End-to-End/
 │
 ├── Dataset/
@@ -32,6 +32,7 @@ Sales-Analytics-End-to-End/
 ├── Python/
 ├── PowerBI/
 └── Images/
+```
 
 
 📊 Project Workflow
